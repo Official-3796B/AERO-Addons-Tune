@@ -1,6 +1,6 @@
-# PlusTune
+# AERO Addons Tune
 
-[Download PlusTune](https://github.com/Official-3796B/PlusTune/releases/latest) for macOS, Windows or Linux. The protected runtime requires the team passphrase.
+[Download AERO Addons Tune](https://github.com/Official-3796B/PlusTune/releases/latest) for macOS, Windows or Linux. The protected runtime requires the team passphrase.
 
 [Unlock the team documentation](https://official-3796b.github.io/PlusLib-Marketplace/?page=tune/index.html).
 
