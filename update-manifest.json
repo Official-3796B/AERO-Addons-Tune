@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "version": "0.3.0",
+  "assets": {
+    "PlusTune-macOS-arm64.zip": {
+      "size": 2165864,
+      "sha256": "5e1e24d393ca64167414c4f607a450143f403c5ef5b04c6dd29b37500e42dbe2"
+    },
+    "PlusTune-Windows-x64.zip": {
+      "size": 3179922,
+      "sha256": "4d71fb0ea104cfed2bba4d4b10e30132914739d5d95dac960868be70afa3232e"
+    },
+    "PlusTune-Linux-x64.tar.gz": {
+      "size": 3359331,
+      "sha256": "9ca5e7e3c7c5b45f0d909671edb68f8e0d6be14cf15774e65f71a13ff7c04cf8"
+    }
+  }
+}
