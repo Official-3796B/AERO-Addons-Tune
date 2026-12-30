@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.3.1",
+  "version": "0.3.2",
   "assets": {
-    "PlusTune-macOS-arm64.zip": {
-      "size": 2165994,
-      "sha256": "a0947477e2a02cf4a123016b13bb2979927d67e7911321fd29c63f2e696de085"
+    "AERO-Addons-Tune-macOS-arm64.zip": {
+      "size": 2166101,
+      "sha256": "2f0628cf09be388310ed9a6e1cd25a778a6c1c30689e61280e02af26d38ba60f"
     },
-    "PlusTune-Windows-x64.zip": {
-      "size": 3184031,
-      "sha256": "62635aed7a9f9db9a23d9961cd784107f36b29b1082ae02f9050327ea1cf5ff7"
+    "AERO-Addons-Tune-Windows-x64.zip": {
+      "size": 3184017,
+      "sha256": "2bd1db1b91345e5210c3addef46fe428df50d9d2f7045ff13cf219a76d214fca"
     },
-    "PlusTune-Linux-x64.tar.gz": {
-      "size": 3359349,
-      "sha256": "5ee97f71522c8e21987e6e7f5124cb4e60885b494620c7c5a99fada2f474e7ee"
+    "AERO-Addons-Tune-Linux-x64.tar.gz": {
+      "size": 3359347,
+      "sha256": "0f15c27609256d70f937e742ad824fdd22613dcd55e6b3b82607f90a39ca1845"
     }
   }
 }
